@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- Shield Background -->
+  <rect x="2" y="2" width="28" height="28" rx="6" fill="url(#favicon-gradient)" stroke="#2563eb" stroke-width="1.5"/>
+  
+  <!-- Document Lines -->
+  <rect x="8" y="8" width="16" height="16" rx="1" fill="white" opacity="0.9"/>
+  <line x1="11" y1="12" x2="21" y2="12" stroke="#2563eb" stroke-width="1" stroke-linecap="round"/>
+  <line x1="11" y1="15" x2="21" y2="15" stroke="#2563eb" stroke-width="1" stroke-linecap="round"/>
+  <line x1="11" y1="18" x2="21" y2="18" stroke="#2563eb" stroke-width="1" stroke-linecap="round"/>
+  <line x1="11" y1="21" x2="21" y2="21" stroke="#2563eb" stroke-width="1" stroke-linecap="round"/>
+  
+  <!-- Checkmark -->
+  <circle cx="20" cy="24" r="3" fill="#10b981"/>
+  <path d="M18.5 24 L19.5 25 L21.5 23" stroke="white" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  
+  <!-- Definitions -->
+  <defs>
+    <linearGradient id="favicon-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1d4ed8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+</svg>
