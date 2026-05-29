@@ -1,16 +1,53 @@
-# React + Vite
+AI-Powered Resume Screening System — Project Description
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An intelligent full-stack recruitment platform designed to simplify and automate the hiring process for both candidates and recruiters using Artificial Intelligence and resume analytics.
 
-Currently, two official plugins are available:
+The platform provides a smart hiring ecosystem where candidates can analyze and improve their resumes, discover skill-based job opportunities, and apply directly through the system. On the recruiter side, the platform automates resume screening, candidate filtering, resume parsing, and shortlisting with AI-driven insights and analytics.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Candidate Features
+AI-based Resume Score Checker
+Resume analysis with improvement suggestions
+Skill-based job recommendations
+Job application portal
+Profile and resume management
+Application tracking system
+Smart matching between candidate skills and job requirements
+Recruiter Features
+Job posting and management
+AI-powered resume screening
+Automatic resume parsing and data extraction
+Resume filtering based on skills, experience, education, and keywords
+Candidate shortlisting and rejection system
+Applicant tracking dashboard
+Advanced search and screening tools
+Recruitment analytics and hiring insights dashboard
+Key Functionalities
+Intelligent candidate-job matching
+Automated resume evaluation
+Resume ranking and scoring
+Real-time application management
+Data visualization and recruitment analytics
+Secure authentication and role-based access control
+Technology Stack
 
-## React Compiler
+Frontend:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+React.js
+Tailwind CSS
 
-## Expanding the ESLint configuration
+Backend:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Node.js
+Express.js
+
+Database:
+
+MongoDB
+
+AI/ML Integration:
+
+Resume parsing APIs / NLP models
+AI-based scoring and recommendation system
+Project Objective
+
+The main objective of this project is to reduce manual recruitment efforts and improve hiring efficiency by automating resume screening and candidate evaluation using AI technologies. The system helps recruiters quickly identify the best candidates while helping job seekers optimize their resumes and apply for relevant jobs more effectively.
